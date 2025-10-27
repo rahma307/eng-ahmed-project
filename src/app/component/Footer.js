@@ -26,9 +26,9 @@ export default function Footer() {
             <Image
               src={logo}
               alt="Company Logo"
-              width={70}
-              height={18}
-              style={{ objectFit: 'contain', width: '70px', height: '18px' }}
+              width={100}
+              height={50}
+              style={{ objectFit: 'contain', width: '100px', height: '50px' }}
             />
           </Box>
         </Box>
@@ -94,7 +94,7 @@ export default function Footer() {
                   transition: 'opacity 0.3s',
                 }}
               >
-                <FontAwesomeIcon icon={icon} size="lg" />
+                <FontAwesomeIcon icon={icon} size="sm" />
               </IconButton>
             ))}
           </Box>
@@ -130,7 +130,7 @@ export default function Footer() {
                   transition: 'opacity 0.3s',
                 }}
               >
-                <FontAwesomeIcon icon={icon} size="lg" />
+                <FontAwesomeIcon icon={icon} size="sm" />
               </IconButton>
             ))}
           </Box>

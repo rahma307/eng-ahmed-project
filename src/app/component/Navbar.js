@@ -54,7 +54,7 @@ export default function Navbar() {
 
   return (
     <>
-    <AppBar position="static" color="inherit" elevation={1} suppressHydrationWarning>
+    <AppBar position="static" color="white" elevation={1} suppressHydrationWarning>
       <Toolbar sx={{ justifyContent: 'space-between', px: { xs: 3, md: 8 }, py: 2 }} suppressHydrationWarning>
         {/* Logo */}
         <Box sx={{ display: 'flex', alignItems: 'center', pl: 1 }}>
@@ -62,7 +62,7 @@ export default function Navbar() {
             src={logo}
             alt="Company Logo"
             width={100}
-            height={25}
+            height={50}
             style={{ objectFit: 'contain' }}
           />
         </Box>
