@@ -35,8 +35,8 @@ export default function CTACards() {
   ];
 
   return (
-    <Box component="section" sx={{ width: '100%', bgcolor: '#fff', py: { xs: 6, sm: 8, md: 10 } }}>
-      <Box sx={{ maxWidth: '1400px', mx: 'auto', px: { xs: 1, sm: 2, md: 3 } }}>
+    <Box component="section" sx={{ width: '94%',marginX:"auto", bgcolor: '#fff', py: { xs: 6, sm: 8, md: 10 } }}>
+      <Box sx={{ maxWidth: '1400px', mx: 'auto', px: { xs: 1.4, sm: 2.2, md: 3 } }}>
         <Box sx={{ 
           display: 'grid', 
           gridTemplateColumns: { xs: '1fr', md: '1fr 1fr' }, 

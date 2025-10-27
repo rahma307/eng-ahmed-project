@@ -44,10 +44,10 @@ export default function Stats() {
       borderRight: '1px solid rgba(89, 69, 52, 0.08)',
     }}
   >
-    <Typography sx={{ fontSize: { xs: '1.6rem', sm: '2.2rem', md: '2.5rem' }, fontWeight: 700, color: '#594534', mb: 1 }}>
+    <Typography sx={{ fontSize: { xs: '1.3rem', sm: '2.2rem', md: '2.5rem' }, fontWeight: 700, color: '#594534', mb: 1 }}>
       {t.stats.stat1Value}
     </Typography>
-    <Typography sx={{ fontSize: { xs: '0.7rem', sm: '0.6rem', md: '0.8rem' }, fontWeight: 500, color: '#594534' }}>
+    <Typography sx={{ fontSize: { xs: '0.5rem', sm: '0.6rem', md: '0.8rem' }, fontWeight: 500, color: '#594534' }}>
       {t.stats.stat1Label}
     </Typography>
   </Box>
@@ -62,10 +62,10 @@ export default function Stats() {
       borderRight: '1px solid rgba(89, 69, 52, 0.08)',
     }}
   >
-    <Typography sx={{ fontSize: { xs: '1.7rem', sm: '2.2rem', md: '2.8rem' }, fontWeight: 700, color: '#594534', mb: 1 }}>
+    <Typography sx={{ fontSize: { xs: '1.3rem', sm: '2.2rem', md: '2.8rem' }, fontWeight: 700, color: '#594534', mb: 1 }}>
       {t.stats.stat2Value}<Box component="span" sx={{ color: '#FF6B35' }}>+</Box>
     </Typography>
-    <Typography sx={{ fontSize: { xs: '0.8125rem', sm: '0.875rem', md: '0.9375rem' }, color: '#594534', lineHeight: 1.6, maxWidth: '200px', mx: 'auto' }}>
+    <Typography sx={{ fontSize: { xs: '0.5rem', sm: '0.875rem', md: '0.9375rem' }, color: '#594534', lineHeight: 1.6, maxWidth: '200px', mx: 'auto' }}>
       {t.stats.stat2Label}
     </Typography>
   </Box>
@@ -79,10 +79,10 @@ export default function Stats() {
       p: { xs: 2, sm: 4 },
     }}
   >
-    <Typography sx={{ fontSize: { xs: '1.6rem', sm: '2.55rem', md: '2.975rem' }, fontWeight: 700, color: '#594534', mb: 1 }}>
+    <Typography sx={{ fontSize: { xs: '1.1rem', sm: '2.55rem', md: '2.975rem' }, fontWeight: 700, color: '#594534', mb: 1 }}>
       {t.stats.stat3Value}
     </Typography>
-    <Typography sx={{ fontSize: { xs: '0.8rem', sm: '0.6rem', md: '0.8rem' }, fontWeight: 500, color: '#594534' }}>
+    <Typography sx={{ fontSize: { xs: '0.5rem', sm: '0.6rem', md: '0.8rem' }, fontWeight: 500, color: '#594534' }}>
       {t.stats.stat3Label}
     </Typography>
   </Box>

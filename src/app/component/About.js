@@ -20,7 +20,7 @@ export default function About() {
   ];
 
   return (
-    <Box component="section" sx={{ width: '100%', py: { xs: 6, sm: 8, md: 12 }, position: 'relative', overflow: 'hidden' }}>
+    <Box component="section" sx={{ width: '94%', py: { xs: 6, sm: 8, md: 12 }, position: 'relative', overflow: 'hidden' }}>
       <Box sx={{ maxWidth: '1200px', mx: 'auto', px: { xs: 2, sm: 3 } }}>
         <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', lg: '1fr 1fr' }, gap: { xs: 4, sm: 5, lg: 8 }, alignItems: 'center' }}>
           {/* Left Side - Content */}
@@ -89,7 +89,7 @@ export default function About() {
             </Box>
 
        
-      <Box sx={{ pt: { xs: 2, sm: 3 }, textAlign: 'right' }}>
+      <Box sx={{ pt: { xs: 2, sm: 3 }, textAlign: language === "ar" ? 'right' : 'left'   }}>
   {/* السطر اللي فيه تابعني + الأيقونات */}
   <Box 
     sx={{ 
@@ -98,6 +98,8 @@ export default function About() {
       justifyContent: 'flex-end',
       flexWrap: 'wrap',
       gap: { xs: 1, sm: 1.5 }
+      ,display:"flex",flexDirection:language==="ar"?"row":"row-reverse",
+       textAlign: language === "ar" ? 'right' : 'left' 
     }}
   >
    
